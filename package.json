@@ -1,0 +1,25 @@
+{
+  "name": "cicd-demo",
+  "version": "1.0.0",
+  "description": "��#\u0000 \u0000C\u0000I\u0000/\u0000C\u0000D\u0000 \u0000D\u0000e\u0000m\u0000o\u0000\r\u0000 \u0000",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dcoder67/cicd-demo.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/dcoder67/cicd-demo/issues"
+  },
+  "homepage": "https://github.com/dcoder67/cicd-demo#readme",
+  "devDependencies": {
+    "jest": "^30.5.2"
+  },
+  "allowScripts": {
+    "jest@30.5.2": true
+  }
+}
